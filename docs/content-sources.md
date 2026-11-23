@@ -5,6 +5,12 @@ Identity, expected graduation in 2029, email, current membership in the Mattia S
 - Mattia Serra: https://www.mattiaserra.com/
 - Aobo Li / Rare AI Lab: https://aobol.github.io/AoboLi/
 
+## November 22, 2026 CV update
+
+The English and Chinese PDFs under `assets/` are the owner's November 22 editions. They document the research roles, the 1D tissue solver, the comparison of 13 classifiers across four detector datasets, and the two-person team's work at the November 21 Galileo Hackathon. The linked EnergyBench repository covers the NEXT detector portion of the wider comparison.
+
+The science education paper lists Wenyu Huang as the fourth author. The two Chinese patent grants name 黄文瑀 as a co-inventor and list Tsinghua University as the original assignee. [Journal record](https://www.hanspub.org/journal/paperinformation?paperid=73923) · [CN117830377B](https://patents.google.com/patent/CN117830377B/zh) · [CN117911861B](https://patents.google.com/patent/CN117911861B/zh)
+
 ## Selected projects
 
 1. **Cell stress.** Grounded in the chats “分析细胞侵入项目代码”, “Create cell-stress study deck”, and “Build standalone 1D cell-stress”, plus the original project rendering scripts and saved numerical states. Describes continuum models and force balance broadly: the older 2D model and newer 1D solver are different. The homepage explorer uses actual 2D baseline states, not the 1D solver. See `cell-data.md` for extraction and model limitations. No verified public repository; contact is by email.

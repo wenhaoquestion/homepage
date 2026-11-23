@@ -13,6 +13,7 @@
 
   const translatedText = [...document.querySelectorAll('[data-i18n]')];
   const translatedLabels = [...document.querySelectorAll('[data-i18n-aria]')];
+  const currentCVLinks = document.querySelectorAll('[data-current-cv]');
   const english = Object.fromEntries([
     ...translatedText.map((element) => [element.dataset.i18n, element.textContent]),
     ...translatedLabels.map((element) => [element.dataset.i18nAria, element.getAttribute('aria-label')]),
@@ -25,12 +26,13 @@
     navAbout: '关于',
     navResearch: '探索方向',
     navProjects: '项目',
+    navCV: '简历（PDF）',
     menuAria: '打开导航',
     mobileNavAria: '移动端导航',
     heroLine1: '始于好奇，',
     heroLine2: '求解世界。',
     heroName: '黄文瑀 / Wing',
-    heroIntro: '加州大学圣地亚哥分校物理学本科生，预计于 2029 年毕业。探索物理系统、机器学习，以及它们之间的规律。',
+    heroIntro: '我在加州大学圣地亚哥分校读物理，预计于 2029 年毕业。我用机器学习从背景中识别稀有粒子事件，也用数值模拟研究生物组织如何形变。',
     explore: '探索我的项目',
     gravityAria: '可交互的引力实验。拖动以发射粒子，或使用发射粒子按钮。调整引力强度，观察轨道如何变化。',
     gravityHint: '引力实验场 — 拖动发射粒子',
@@ -41,17 +43,19 @@
     studyLabel: '学习',
     studyValue: 'UC San Diego 物理学 · 2029',
     focusLabel: '关注',
-    focusValue: '学习系统与计算',
+    focusValue: '粒子物理与组织力学',
     locationLabel: '所在地',
     locationValue: '美国加州，圣地亚哥',
     aboutLabel: '关于我',
     aboutLine1: '对规律保持好奇。',
     aboutLine2: '对答案继续追问。',
-    aboutP1: '我是黄文瑀（Wenyu Huang），也可以叫我 Wing。目前在加州大学圣地亚哥分校攻读物理学本科，预计于 2029 年毕业。我的兴趣横跨物理系统、数学与机器学习。',
-    aboutP2: '我喜欢将想法变成模型，用代码检验它们，再寻找解释尚未触及的地方。这里记录我正在探索的问题，以及一路构建的项目。',
+    aboutP1: '我是黄文瑀（Wenyu Huang），也可以叫我 Wing。在 Aobo Li 课题组，我研究当粒子事件的能量相近时，模型能否区分信号与背景。在 Mattia Serra 课题组，我编写模拟程序，研究细胞之间的力如何改变组织的形状。',
+    aboutP2: '2026 年 11 月 21 日，我和一位队友参加了 UC San Diego 的 Galileo 黑客松，一起做了七道赛题。我们根据光到达探测器的时间定位中微子事件中的两次闪光，还训练模型预测运动翼型后方的涡流。',
     affiliationLabel: '目前所在课题组',
     serraGroup: 'Mattia Serra 课题组',
     liGroup: 'Aobo Li 课题组',
+    cvTitle: '个人简历',
+    cvUpdated: '更新于 2026 年 11 月 22 日',
     researchLabel: '探索方向',
     researchTitle: '值得继续追问的问题。',
     research1Title: '从物理信号中学习',
@@ -60,15 +64,21 @@
     research2Title: '生命系统的力学',
     research2Desc: '局部作用力、主动应力与材料性质，如何共同塑造集体运动和组织形变？',
     research2Topics: '连续介质力学 / 生物物理',
+    outputsTitle: '论文与专利',
+    paperTitle: '如何利用自媒体激发中学生对于科学的兴趣',
+    paperCitation: '合著 · 《教育进展》，2023 年第 13 卷第 10 期，7704–7711 页。',
+    patentCredit: '我是以下两项中国发明专利的共同发明人。两项专利均于 2025 年获授权，专利权人为清华大学。',
+    patentQuality: '根据露头图像中的裂隙评估岩石质量。',
+    patentConnectivity: '计算岩体裂隙网络的连通指数。',
     projectsLabel: '精选项目',
     projectsTitle: '让想法落地。',
     allRepos: '全部代码仓库',
     cellTitle: '细胞应力',
     cellCategory: '组织力学 / Mattia Serra 课题组',
-    cellDesc: '通过连续介质模型、力平衡分析与数值实验，探索主动应力和弹性如何影响组织形变。',
+    cellDesc: '我编写了一维求解器，研究撤去外力后，组织在什么条件下仍会保持收缩。下方的二维模拟可以用来观察细胞面积和肌球蛋白分布随时间的变化。',
     discussResearch: '交流这项研究',
     project1Category: '粒子物理与机器学习 / Aobo Li 课题组',
-    project1Desc: '通过能量匹配对比与能量依赖性诊断，从整体准确率之外的角度评估粒子事件模型。',
+    project1Desc: '我编写工具，在四个中微子探测器数据集上比较 13 个事件分类器。将信号与背景的能量分布匹配后，就能检验模型能从探测器的击中分布中读出多少信息。',
     project1Aria: 'EnergyBench — 查看代码仓库',
     energyImageAria: '放大 EnergyBench 图表',
     energyCaption: '研究图表 — 模型对比与能量依赖性诊断。',
@@ -146,7 +156,7 @@
     },
     'zh-CN': {
       title: '黄文瑀 Wenyu Huang — 物理与计算',
-      description: '黄文瑀（Wenyu Huang）— 加州大学圣地亚哥分校物理学本科生，预计于 2029 年毕业。探索物理系统、机器学习与科学计算。',
+      description: '黄文瑀（Wenyu Huang），加州大学圣地亚哥分校物理学本科生。这里收录了我的粒子物理与组织力学研究、精选项目和中英文简历。',
       ogTitle: '黄文瑀 Wenyu Huang — 物理与计算',
       ogDescription: '始于好奇，求解世界。黄文瑀的物理探索、学习系统与精选项目。',
     },
@@ -186,6 +196,11 @@
     language = nextLanguage === 'zh-CN' ? 'zh-CN' : 'en';
     const dictionary = language === 'zh-CN' ? chinese : english;
     root.lang = language;
+    const cv = document.querySelector(`#cv a[hreflang="${language}"]`);
+    currentCVLinks.forEach((link) => {
+      link.href = cv.href;
+      link.hreflang = cv.hreflang;
+    });
     translatedText.forEach((element) => {
       const key = element.dataset.i18n;
       element.textContent = dictionary[key] ?? english[key];

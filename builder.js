@@ -35,6 +35,7 @@
     ['.research', 'frame'], ['.contact', 'frame'],
     ['.section-label', 'tight'], ['#about-title', 'tight'], ['.about-copy > p', 'tight'],
     ['.affiliations', 'rule-top'], ['.affiliations > p', 'tight'], ['.affiliations .text-link', 'box'],
+    ['.cv-editions', 'rule-top'], ['.cv-editions > div:first-child', 'tight'], ['.cv-links a', 'box'],
     ['#research-title', 'tight'], ['.research-item', 'box'],
     ['#projects-title', 'tight'], ['.section-heading > .text-link', 'box'],
     ['.project-item', 'rule-top'], ['.project-item > summary', 'box'], ['.project-summary', 'tight'],
