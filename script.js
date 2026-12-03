@@ -50,12 +50,15 @@
     aboutLine1: '对规律保持好奇。',
     aboutLine2: '对答案继续追问。',
     aboutP1: '我是黄文瑀（Wenyu Huang），也可以叫我 Wing。在 Aobo Li 课题组，我研究当粒子事件的能量相近时，模型能否区分信号与背景。在 Mattia Serra 课题组，我编写模拟程序，研究细胞之间的力如何改变组织的形状。',
-    aboutP2: '2026 年 11 月 21 日，我和一位队友参加了 UC San Diego 的 Galileo 黑客松，一起做了七道赛题。我们根据光到达探测器的时间定位中微子事件中的两次闪光，还训练模型预测运动翼型后方的涡流。',
+    aboutP2: '2026 年 11 月 21 日，我和一位队友在 UC San Diego 的 Galileo 黑客松参加了第二赛道的七项挑战。在暂定榜单上，我们有五项排第一，另外两项排第二，分别是翼型尾流预测和地球中微子事件定位。',
+    galileoResults: '查看赛事榜单',
     affiliationLabel: '目前所在课题组',
     serraGroup: 'Mattia Serra 课题组',
     liGroup: 'Aobo Li 课题组',
     cvTitle: '个人简历',
-    cvUpdated: '更新于 2026 年 11 月 22 日',
+    cvUpdated: '更新于 2026 年 12 月 2 日',
+    resumeEdition: '精简简历 · 2 页',
+    fullEdition: '完整简历 · 4 页',
     researchLabel: '探索方向',
     researchTitle: '值得继续追问的问题。',
     research1Title: '从物理信号中学习',
@@ -116,7 +119,7 @@
     arcadeLive: '在浏览器中游玩 ↗',
     growthTitle: '信息驱动的神经网络生长',
     growthCategory: '神经网络 / 结构自适应',
-    growthDesc: '通过理论分析与数值实验，研究神经网络中的神经元分裂与结构自适应。',
+    growthDesc: '模型什么时候值得把输入分成更细的组？我用华盛顿特区和首尔的共享单车需求数据做了回测。在两个城市，预热期后固定分组的预测效果都达到或超过了持续细分的模型。',
     growthRepoAria: '信息驱动的神经网络生长 — 查看 GitHub 代码仓库',
     growthImageAria: '放大神经元分裂示意图',
     growthCaption: '概念示意 — 神经元分裂改变网络结构。非实验数据。',
@@ -196,7 +199,7 @@
     language = nextLanguage === 'zh-CN' ? 'zh-CN' : 'en';
     const dictionary = language === 'zh-CN' ? chinese : english;
     root.lang = language;
-    const cv = document.querySelector(`#cv a[hreflang="${language}"]`);
+    const cv = document.querySelector(`#full-cv a[hreflang="${language}"]`);
     currentCVLinks.forEach((link) => {
       link.href = cv.href;
       link.hreflang = cv.hreflang;

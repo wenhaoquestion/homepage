@@ -5,9 +5,15 @@ Identity, expected graduation in 2029, email, current membership in the Mattia S
 - Mattia Serra: https://www.mattiaserra.com/
 - Aobo Li / Rare AI Lab: https://aobol.github.io/AoboLi/
 
+## December 2, 2026 résumé update
+
+The owner’s two-page résumés and four-page CVs supply the bilingual document editions in About. The bike-share comparison comes from historical tests on Washington, D.C., and Seoul data. In both cities, keeping groups fixed after warm-up performed at least as well as continued splitting.
+
+On December 2, the organizer listed team G2-45 first on five Track 2 challenge boards and second on the airfoil wake and geoneutrino challenges. The standings are provisional. [Galileo leaderboard](https://siderius.scitra.org/hackathon/leaderboard) · [Organizer’s standings data](https://submit.siderius.scitra.org/api/leaderboard)
+
 ## November 22, 2026 CV update
 
-The English and Chinese PDFs under `assets/` are the owner's November 22 editions. They document the research roles, the 1D tissue solver, the comparison of 13 classifiers across four detector datasets, and the two-person team's work at the November 21 Galileo Hackathon. The linked EnergyBench repository covers the NEXT detector portion of the wider comparison.
+The November 22 CVs document the research roles, the 1D tissue solver, the comparison of 13 classifiers across four detector datasets, and the two-person team's work at the November 21 Galileo Hackathon. The linked EnergyBench repository covers the NEXT detector portion of the wider comparison.
 
 The science education paper lists Wenyu Huang as the fourth author. The two Chinese patent grants name 黄文瑀 as a co-inventor and list Tsinghua University as the original assignee. [Journal record](https://www.hanspub.org/journal/paperinformation?paperid=73923) · [CN117830377B](https://patents.google.com/patent/CN117830377B/zh) · [CN117911861B](https://patents.google.com/patent/CN117911861B/zh)
 

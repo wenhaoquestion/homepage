@@ -13,7 +13,7 @@ Open [localhost:8000](http://localhost:8000). Use HTTP rather than opening the H
 ## Features
 
 - English by default; Chinese switch with translated content, controls, metadata, and image descriptions.
-- The navigation opens the CV for the current language. Both PDF editions are available under About.
+- The navigation opens the full CV for the current language. About offers a two-page résumé and a four-page CV in both English and Chinese.
 - Light and dark themes. Initial theme follows the system; explicit language/theme choices are remembered locally.
 - Interactive gravity experiment with draggable particle launches, adjustable gravity, keyboard controls, reset, and pause.
 - Scroll reveals, reading progress, active navigation, native project disclosures, and image enlargement.
@@ -32,7 +32,7 @@ Open [localhost:8000](http://localhost:8000). Use HTTP rather than opening the H
 | `cell-study.js` | Browser rendering and controls for real saved simulation fields. |
 | `builder.js` | Opening animation: one glowing cursor follows the pointer on a blank canvas; the first click or scroll splits it into one cursor per element, which draw the page with marquee selections. Sections redraw as they scroll into view in either direction, and idle cursors disappear. Skipped with reduced motion; styles are the `bp-` rules at the end of `styles.css`. |
 | `assets/cell-fields.json` | Compact original simulation data; see `docs/cell-data.md`. |
-| `assets/Wenyu_Huang_CV.pdf`, `assets/Wenyu_Huang_CV_zh.pdf` | English and Chinese CVs. When replacing them, update the date under About in both languages. |
+| `assets/Wenyu_Huang_Resume*.pdf`, `assets/Wenyu_Huang_CV*.pdf` | Short résumés and full CVs. The Chinese filenames end in `_zh`. Update the displayed revision date and page counts when replacing the files. |
 | `docs/design.md` | Design direction and intentional adaptations. |
 | `docs/content-sources.md` | Source notes for project descriptions and media. |
 
